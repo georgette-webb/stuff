@@ -2,11 +2,13 @@
 
 A working farm of [Claude Code Skills](https://code.claude.com/docs/en/skills.md) — curated to fill gaps the official skills don't cover, designed for daily use, and built to ship real products.
 
-> 12 skills · zero dependencies · install in one command
+> 24 skills · zero dependencies · install in one command
 
 ## What's in here
 
 Each skill is a folder with a `SKILL.md` and any reference/helper files. Drop the folder into `~/.claude/skills/` (personal) or `<repo>/.claude/skills/` (project) and Claude Code picks them up automatically.
+
+### Builder skills — code, ship, debug
 
 | Skill | What it does | When it fires |
 |---|---|---|
@@ -24,14 +26,34 @@ Each skill is a folder with a `SKILL.md` and any reference/helper files. Drop th
 | **[tweet-thread](./tweet-thread/)** | Launch threads / build-in-public posts that don't sound AI | "draft a tweet", "thread for the launch", "post about this" |
 | **[agent-forge](./agent-forge/)** | Scaffolds new skills and subagents (the meta-skill) | "make a skill for", "create a subagent", "new slash command" |
 
+### Creative skills — name, write, see, hear
+
+| Skill | What it does | When it fires |
+|---|---|---|
+| **[name-bureau](./name-bureau/)** | Names products/features/startups/characters with taste — short, opinionated lists | "name this", "what should I call", "naming for", "rename" |
+| **[image-prompt](./image-prompt/)** | Composes Midjourney/Flux/Nano Banana prompts with lens, light, blocking, style | "Midjourney prompt", "image prompt", "art direction for an AI image" |
+| **[video-prompt](./video-prompt/)** | Sora/Veo/Runway/Kling prompts with camera move, tempo, lens, continuity | "Sora prompt", "video prompt", "AI video for", "B-roll prompt" |
+| **[suno-prompt](./suno-prompt/)** | Suno/Udio music prompts — era, instrumentation, vocal, lyric structure | "Suno prompt", "AI song", "make a track", "lyrics for" |
+| **[moodboard](./moodboard/)** | Structured creative brief: manifesto, refs, anti-refs, palette, type, don'ts | "mood board for", "vibe doc", "creative brief", "art direction" |
+| **[beat-sheet](./beat-sheet/)** | Story structure (Save the Cat / Hero's Journey / Story Circle / TED arc) | "beat sheet", "outline this story", "structure my talk", "narrative arc" |
+| **[char-bible](./char-bible/)** | Character profiles with want vs need, contradiction, voice, secret, anti-version | "character for", "develop this character", "protagonist", "voice for" |
+| **[world-loom](./world-loom/)** | Fictional worlds — premise rules, geography, factions, system, anti-list | "world-building", "magic system", "fictional setting", "RPG world" |
+| **[pitch-deck](./pitch-deck/)** | 10-slide investor deck (problem → solution → why now → ... → ask) | "pitch deck", "investor deck", "demo day", "10-slide deck" |
+| **[headline-lab](./headline-lab/)** | Headline variants across 8 frameworks with reasoning + top picks | "headline for", "title for", "subject line", "make this catchier" |
+| **[micro-copy](./micro-copy/)** | UI microcopy — buttons, errors, empty states, tooltips, confirms | "button label", "error message", "empty state", "tooltip", "UX copy" |
+| **[voice-print](./voice-print/)** | Capture a person/brand voice as a reusable guide; ghostwrite in voice | "in my voice", "sound like me", "match this voice", "ghostwrite as" |
+
 ## Why these specifically
 
-Big-name skill collections cover most of the obvious lanes — frontend-design, Remotion, document handlers (docx/pdf/pptx/xlsx), DuckDB, integration platforms, full-SDLC frameworks like Superpowers. This farm is deliberately *adjacent*:
+Big-name skill collections cover most of the obvious lanes — frontend-design, Remotion, document handlers (docx/pdf/pptx/xlsx), DuckDB, integration platforms, full-SDLC frameworks like Superpowers, marketing packs from boringmarketer/Vibe Marketer/Composio. This farm is deliberately *adjacent*:
 
 - **Daily git/PR ergonomics** that you do every single day
 - **The full idea→ship pipeline** as composable steps
 - **Viral artifact production** — landing pages, brand kits, launch threads
 - **Code-quality power tools** — surgical refactors, real tests, env triage
+- **Creative prompt craft** — image, video, and music prompts that don't read as slop
+- **Story craft** — beat sheets, character bibles, world-building as composable Skills
+- **Voice & copy** — naming, headlines, microcopy, voice-prints
 - **Meta** — prompt-forge for any AI feature you build, agent-forge to extend the farm
 
 ## Install
