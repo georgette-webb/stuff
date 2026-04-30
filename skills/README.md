@@ -2,7 +2,7 @@
 
 A working farm of [Claude Code Skills](https://code.claude.com/docs/en/skills.md) — curated to fill gaps the official skills don't cover, designed for daily use, and built to ship real products.
 
-> 24 skills · zero dependencies · install in one command
+> 28 skills · zero dependencies · install in one command
 
 ## What's in here
 
@@ -42,6 +42,10 @@ Each skill is a folder with a `SKILL.md` and any reference/helper files. Drop th
 | **[headline-lab](./headline-lab/)** | Headline variants across 8 frameworks with reasoning + top picks | "headline for", "title for", "subject line", "make this catchier" |
 | **[micro-copy](./micro-copy/)** | UI microcopy — buttons, errors, empty states, tooltips, confirms | "button label", "error message", "empty state", "tooltip", "UX copy" |
 | **[voice-print](./voice-print/)** | Capture a person/brand voice as a reusable guide; ghostwrite in voice | "in my voice", "sound like me", "match this voice", "ghostwrite as" |
+| **[kid-book](./kid-book/)** | Children's book with page-by-page text + art direction, format-aware | "children's book", "picture book", "kids book", "bedtime story" |
+| **[slide-craft](./slide-craft/)** | Slides that don't look like Keynote/PowerPoint defaults; system-first design | "slides for", "presentation deck", "design my slides", "slide layout" |
+| **[interactive-fiction](./interactive-fiction/)** | Branching narrative — Twine/Ink/CYOA/dialogue trees, with explosion control | "branching story", "interactive fiction", "Twine", "Ink", "dialogue tree" |
+| **[game-design-doc](./game-design-doc/)** | One-pager / vertical slice doc / living GDD by stage | "game design doc", "GDD", "design doc for my game", "game pitch" |
 
 ## Why these specifically
 
@@ -52,8 +56,9 @@ Big-name skill collections cover most of the obvious lanes — frontend-design, 
 - **Viral artifact production** — landing pages, brand kits, launch threads
 - **Code-quality power tools** — surgical refactors, real tests, env triage
 - **Creative prompt craft** — image, video, and music prompts that don't read as slop
-- **Story craft** — beat sheets, character bibles, world-building as composable Skills
-- **Voice & copy** — naming, headlines, microcopy, voice-prints
+- **Story craft** — beat sheets, character bibles, world-building, branching narrative as composable Skills
+- **Voice & copy** — naming, headlines, microcopy, voice-prints, kids' books
+- **Presentation craft** — slide systems and game design docs
 - **Meta** — prompt-forge for any AI feature you build, agent-forge to extend the farm
 
 ## Install
